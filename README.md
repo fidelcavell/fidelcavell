@@ -1,12 +1,18 @@
-# Hi there, I'm Fidel Cavell! 👋
+### 👋 Hi there, I'm Fidel Cavell 
 
-🚀 **Software Engineer | Apple Developer Academy Learner | IT Graduate**
-
-I am a passionate Software Engineer specializing in **Mobile Development**. Having recently graduated with an IT degree, I am currently honing my iOS development skills at the **Apple Developer Academy**.
+I'm a Computer Science graduate and Software Engineer passionate about crafting seamless mobile application experiences and scalable backend systems.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### 🚀 What I'm Up To
+
+* 🔭 Building and shipping iOS applications at the **Apple Developer Academy**.
+
+* ⚙️ Constantly exploring clean architecture, scalable backend design, great UX and learning DevOps from scratch.
+
+---
+
+### 🛠️ Tech Stack and Tools
 
 <div align="left">
   <a href="#">
@@ -17,10 +23,10 @@ I am a passionate Software Engineer specializing in **Mobile Development**. Havi
 ---
 
 ### 📫 Let's Connect & Collaborate!
-If you're a recruiter, a fellow developer, or just want to talk tech, feel free to reach out:
+If you're a recruiter, a fellow developer, or just want to talk tech, feel free to reach out to me:
 
 * 💼 **LinkedIn:** [linkedin.com/in/fidelcavell](https://id.linkedin.com/in/fidelcavell)
-* 📧 **Email:** [mail@gmail.com](mailto:mail@gmail.com)
-* 🌐 **Portfolio:** [Link]
+* 📧 **Email:** [fidelcavell.dev@gmail.com](mailto:fidelcavell.dev@gmail.com)
+* 🌐 **Portfolio:** [Portfolio Website](https://fidelcavell.netlify.app)
 
 Let's build something amazing together! 📱✨
